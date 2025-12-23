@@ -1,0 +1,5 @@
+Bill breakdown: 
+Rice:                     ...$4.99 
+5:                        ...$5 
+tip:                      ...$0
+total:                    ...$9.99
